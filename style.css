@@ -64,16 +64,17 @@ body {
 }
 
 nav {
-  position: sticky;
-  display: grid;
-  justify-content: space-between;
-  align-items: center;
-  background: linear-gradient(135deg, #1f2937, #374151);
-  color: #fff;
-  padding: 12px 24px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
-  align-content: center;
-  grid-auto-flow: column;
+    position: sticky;
+    gap: 5px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1f2937, #374151);
+    color: #fff;
+    padding: 12px 24px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    align-content: center;
+    grid-auto-flow: column;
 }
 
 nav img {

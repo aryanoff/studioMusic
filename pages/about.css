@@ -1,0 +1,25 @@
+section h1, .p{
+    align-items: center;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: center;
+    justify-items: center;
+    align-content: center;
+    margin: 20px;
+}
+
+section h3{
+    align-items: start;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: start;
+    justify-items: center;
+    align-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+section .aboutus{
+    margin: 20px;
+}
